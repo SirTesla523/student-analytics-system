@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Analytics Dashboard</title>
+</head>
+<body>
+    <h1>📊 Student Analytics Dashboard</h1>
+
+    <h2>Student Average Scores</h2>
+    <table border="1">
+        <tr>
+            <th>Student</th>
+            <th>Average Score</th>
+        </tr>
+        {% for s in students %}
+        <tr>
+            <td>{{ s[0] }}</td>
+            <td>{{ s[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Course Pass Rates</h2>
+    <table border="1">
+        <tr>
+            <th>Course</th>
+            <th>Pass Rate (%)</th>
+        </tr>
+        {% for c in courses %}
+        <tr>
+            <td>{{ c[0] }}</td>
+            <td>{{ c[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Student Ranking</h2>
+    <table border="1">
+        <tr>
+            <th>Rank</th>
+            <th>Student</th>
+            <th>Average</th>
+        </tr>
+        {% for r in ranking %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ r[0] }}</td>
+            <td>{{ r[1] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
